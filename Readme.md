@@ -1,5 +1,7 @@
 # TP6 - Base de données Cluedo
 
+Dépôt GitHub : https://github.com/LohanCode/tp6-cluedo
+
 ## Lancer le projet
 Exécuter les scripts du dossier sql dans cet ordre :
 1. 01_creation.sql (supprime et recrée la base)
