@@ -3,23 +3,25 @@
 Dépôt GitHub : https://github.com/LohanCode/tp6-cluedo
 
 ## Lancer le projet
+
 Exécuter les scripts du dossier sql dans cet ordre :
-1. 01_creation.sql (supprime et recrée la base)
-2. 02_donnees.sql
-3. 03_requetes.sql
-4. 04_fonctions_procedures.sql
-5. 05_tests.sql (une ligne à la fois, certaines erreurs sont voulues)
+
+1. 01\_creation.sql (supprime et recrée la base)
+2. 02\_donnees.sql
+3. 03\_requetes.sql
+4. 04\_fonctions\_procedures.sql
+5. 05\_tests.sql (une ligne à la fois, certaines erreurs sont voulues)
 
 ## Documentation
-- [MCD](conception/MCD.md)
-- [MLD](conception/MLD.md)
-- [MPD](conception/MPD.png)
+
+* [MCD](conception/MCD.md)
+* [MLD](conception/MLD.md)
+* [MPD](conception/MPD.png)
 
 ## Choix de conception
-- Trois liens vers Carte pour garantir un suspect, une arme et un lieu.
-- Une seule accusation par joueur et par partie.
-- Le taux de victoire est calculé sur toutes les participations.
-- La règle des 3 à 6 joueurs est à vérifier par l'application.
 
-## Utilisation de l'IA
-IA utilisée pour m'aider sur la conception et les scripts SQL, testés ensuite sur ma base.
+* Trois liens vers Carte pour garantir un suspect, une arme et un lieu.
+* Une seule accusation par joueur et par partie.
+* Le taux de victoire est calculé sur toutes les participations.
+* La règle des 3 à 6 joueurs est à vérifier par l'application.
+
