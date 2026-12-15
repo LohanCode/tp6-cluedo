@@ -1,7 +1,5 @@
 # TP6 - Base de données Cluedo
 
-Base de données pour gérer des parties de Cluedo (MariaDB 10.4, XAMPP).
-
 ## Lancer le projet
 Exécuter les scripts du dossier sql dans cet ordre :
 1. 01_creation.sql (supprime et recrée la base)
@@ -13,7 +11,7 @@ Exécuter les scripts du dossier sql dans cet ordre :
 ## Documentation
 - [MCD](conception/MCD.md)
 - [MLD](conception/MLD.md)
-- [MPD](conception/MPD.md)
+- [MPD](conception/MPD.png)
 
 ## Choix de conception
 - Trois liens vers Carte pour garantir un suspect, une arme et un lieu.
